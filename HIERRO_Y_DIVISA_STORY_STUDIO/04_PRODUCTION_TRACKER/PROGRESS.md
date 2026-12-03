@@ -2,7 +2,7 @@
 
 Última actualización: lote final (fases 1–6 completas para los 12 capítulos).
 
-> Todo lo que figura como «OK» existe como **texto** en este repositorio: guiones, archivos de voz preparados para ElevenLabs, prompts de imagen y prompts de vídeo. **No se ha generado ningún audio, imagen ni vídeo.** `SCENE_INDEX.csv` (columnas `imagen_generada`, `video_generado`) y `VOICE_RECORDING_TRACKER.csv` (columna `estado`) lo reflejan.
+> Todo lo que figura como «OK» existe como **texto** en este repositorio: guiones, archivos de voz preparados para ElevenLabs, prompts de imagen y prompts de vídeo. **No se ha generado ningún audio definitivo, imagen ni vídeo** (sí hay voces provisionales, ver fase 7). `SCENE_INDEX.csv` (columnas `imagen_generada`, `video_generado`) y `VOICE_RECORDING_TRACKER.csv` (columna `estado`) lo reflejan.
 
 ## Estado por fase
 
@@ -14,6 +14,8 @@
 | 4 | Prompts de imagen | **OK** · 55 prompts de escena + 37 fichas maestras de identidad |
 | 5 | Prompts de vídeo | **OK** · 55 prompts, cada uno parte de su imagen |
 | 6 | Auditoría de continuidad y paquete final | **OK** · `AUDIT_REPORT.md` sin problemas abiertos |
+| 7 | Audio provisional (Piper, gratis) | **OK** · 1.162 tomas + 55 escenas montadas (~76 min) en `05_AUDIO/PROVISIONAL/` |
+| 8 | Audio definitivo (ElevenLabs) | Pendiente: requiere plan de pago (ver `05_AUDIO/README.md`) |
 
 ## Estado por capítulo
 

@@ -91,6 +91,11 @@ def main():
     for i, r in enumerate(rows, 1):
         if chapter and r["capitulo"] != chapter:
             continue
+        name = r["archivo_audio"].replace("_T01.wav", "")
+        dst = OUT / f"CHAPTER_{r['capitulo']}" / f"{name}.mp3"
+        if dst.exists() and "--force" not in sys.argv:
+            scenes.setdefault(r["escena"], []).append((r["id"], dst))
+            continue
         model, spk, pitch, length = CAST[r["personaje"]]
         if model not in voices:
             voices[model] = PiperVoice.load(str(MODELS / f"es_ES-{model}.onnx"))
@@ -98,15 +103,19 @@ def main():
         with wave.open(str(raw), "wb") as w:
             voices[model].synthesize_wav(clean(r["texto"]), w,
                                          syn_config=SynthesisConfig(speaker_id=spk, length_scale=length))
-        name = r["archivo_audio"].replace("_T01.wav", "")
-        dst = OUT / f"CHAPTER_{r['capitulo']}" / f"{name}.mp3"
         dst.parent.mkdir(parents=True, exist_ok=True)
         af = [f"rubberband=pitch={pitch}"] if pitch != 1.0 else []
         if fx_chain(r["fx"]):
             af.append(fx_chain(r["fx"]))
         af += ["loudnorm=I=-20:TP=-2", "aresample=44100"]
-        subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(raw), "-af", ",".join(af),
-                        "-ac", "1", "-b:a", "64k", str(dst)], check=True)
+        # si un filtro falla (p. ej. vibrato en tomas muy cortas), se reintenta sin él
+        for chain in (af, [x.replace(",vibrato=f=0.6:d=0.15", "") for x in af], af[1:] if pitch != 1.0 else af):
+            res = subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(raw), "-af", ",".join(chain),
+                                  "-ac", "1", "-b:a", "64k", str(dst)])
+            if res.returncode == 0:
+                break
+        else:
+            raise SystemExit(f"ffmpeg falló en {r['id']}")
         scenes.setdefault(r["escena"], []).append((r["id"], dst))
         if i % 50 == 0:
             print(f"  {i} tomas…", flush=True)
