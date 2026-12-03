@@ -1,0 +1,464 @@
+{
+  "ALEJANDRO": {
+    "principal": {
+      "voice_id": "CcaM0Ks6lmSkmopauVPn",
+      "public_owner_id": "9668459848e51d3e1c3e5621d8d50dc421cb5825363538779baafcbf53ff246b",
+      "name": "Javi - Relaxed",
+      "gender": "male",
+      "age": "young",
+      "accent": "peninsular",
+      "description": "Young male voice, Spanish from Spain (Peninsular Spanish)—approachable, natural, and energetic. For short poker videos.",
+      "preview_url": "https://api.us.elevenlabs.io/v1/voices/CcaM0Ks6lmSkmopauVPn/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJhNjdiMGU0Y2U5ZGU0ZDFhYmVmZjMxN2UxMzcxOTk1NCIsImZpbGVuYW1lIjoiNWFlNWRmNzItMGUwOS00NTQ5LTk5NTMtYWQ2ZTMzNDcxMjgyLm1wMyIsInRpbWVzdGFtcCI6MTc5NjI3NzYwMDAwMDAwMH0%3D"
+    },
+    "alternativa": {
+      "voice_id": "U1qYNY0pKaPbq2VSGpif",
+      "public_owner_id": "8f7f17b25df105504a4c8f4e206d5b2a42fd6c9d9f6988443c2f7901fb0136fc",
+      "name": "Carlos",
+      "gender": "male",
+      "age": "young",
+      "accent": "peninsular",
+      "description": "Spanish voice of a 21-year-old; motivated, calm, emphatic; Madrid accent; medium pitch.",
+      "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/cd509674d134418a89ab6aacbf2bc11b/voices/U1qYNY0pKaPbq2VSGpif/ff137fcc-35a3-4c15-8124-1b151fe4c7dc.mp3"
+    }
+  },
+  "MANUEL": {
+    "principal": {
+      "voice_id": "nMvZRihyU408YNgNXHuX",
+      "public_owner_id": "ce0d9e0e3e1cc993951ad6160bd05af734efd99969cfce3b454a87c1b586a062",
+      "name": "Gaspar - Raspy, Grumpy Spanish Man",
+      "gender": "male",
+      "age": "old",
+      "accent": "peninsular",
+      "description": "Gaspar is a mature male voice from Spain with a distinctive raspy, gravelly and slightly metallic tone. His rough, smoker-like texture and naturally grumpy, sarcastic delivery give him an authentic, weathered personality. Perfect for grumpy older men, video game characters, NPCs, comedy, crime dramas, gritty dialogue and storytelling. His Castilian Spanish accent, dry humor and expressive delivery make him ideal for creators looking for a memorable, unconventional Spanish character voice.",
+      "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/d53067ffacd64e828b296e9be8fb947f/voices/nMvZRihyU408YNgNXHuX/M54yESNSSKfM5q6RAAVP.mp3"
+    },
+    "alternativa": {
+      "voice_id": "orF2qy9215xjwqqxqsWW",
+      "public_owner_id": "3fa50c02b2a258918cc661fdf2c741830fcffdbef10297caedb757166d9fff5c",
+      "name": "Rafael - Expressive and Theatrical",
+      "gender": "male",
+      "age": "old",
+      "accent": "peninsular",
+      "description": "Spanish Mature Storytelling, Expressive and Colourful voice, a bit raspy, ideal for inspiring epic tales and legends.",
+      "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/70aeebf22b3d4b519e6b9d205612971d/voices/orF2qy9215xjwqqxqsWW/Ebnx2lg8i00UFK1bDKXe.mp3"
+    }
+  },
+  "DON ERNESTO": {
+    "principal": {
+      "voice_id": "7qXldmK3yFlWBHejdkpP",
+      "public_owner_id": "ea5c04d5ee51c42a6564abd230946b5501439d4c3cb2b1cf4cad4bd9dc01cdeb",
+      "name": "Julio",
+      "gender": "male",
+      "age": "old",
+      "accent": "peninsular",
+      "description": "Mature male voice. Deep, clear, and with perfect diction. Speaking Peninsular Spanish.",
+      "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/834bcb1474cc42969edc03951586ecf3/voices/7qXldmK3yFlWBHejdkpP/39b62952-9fcd-4b74-acc8-2273d0be9232.mp3"
+    },
+    "alternativa": {
+      "voice_id": "GojDwihhnL1f7RrBuXsJ",
+      "public_owner_id": "0accd5cfaaabc376ff2d1b8b731e572ff3e79be12691759ade3348ae0ffb7e9c",
+      "name": "Luis - Polished, Mature and Credible",
+      "gender": "male",
+      "age": "old",
+      "accent": "peninsular",
+      "description": "Warm, semi-deep voice with authenticity and depth. At 62, I deliver credibility and humanity, with the versatility to sound friendly and engaging or strong and commanding. A unique voice that brings stories to life and connects emotionally with the audience.",
+      "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/8f832f68794e4e7cb6cdb17339b25e9c/voices/GojDwihhnL1f7RrBuXsJ/4QJcYrdP20KGernlza4s.mp3"
+    }
+  },
+  "RICARDO": {
+    "principal": {
+      "voice_id": "z3kTTwYbQrmL7ckdGcJi",
+      "public_owner_id": "e9a6840c69b79812b77ea81fa11d55aaf80dcf1938fa0137bf7f514f67f75c99",
+      "name": "Martin Osborne - Polished and Intense",
+      "gender": "male",
+      "age": "middle_aged",
+      "accent": "peninsular",
+      "description": "Middle aged man with a Spanish-Castillian voice. Perfect for Suspense & Intense Characters.",
+      "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/user/8RYUsFHsalUXjwVG0LjhNwH1j022/voices/z3kTTwYbQrmL7ckdGcJi/WK41uQQXRa5cNZ33O6WE.mp3"
+    },
+    "alternativa": {
+      "voice_id": "5egO01tkUjEzu7xSSE8M",
+      "public_owner_id": "c992b28e122c401105a38e2e660aec31bb209a9960f811c02447dd3aee542ef1",
+      "name": "Carmelo - Mature, Mysterious and Clear",
+      "gender": "male",
+      "age": "middle_aged",
+      "accent": "peninsular",
+      "description": "Mature, wise, smooth and deep storytelling Spanish voice. The voice of experience from a professional mature voice actor. The warm, raspy, whispery tone makes it ideal for adding depth and emotion to your stories.",
+      "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/user/0DpohMMjjdS9EL1e1JomEmnZraP2/voices/5egO01tkUjEzu7xSSE8M/uSWwZMtApWBuaSW2cKXR.mp3"
+    }
+  },
+  "JAVIER": {
+    "principal": {
+      "voice_id": "svj03RH3i7SeP6ikII3q",
+      "public_owner_id": "b2b1f19d4846f75acd48c2b14a17ce901c705ae0cb86fab8e069444cc8268695",
+      "name": "Juanka Dominguez - Actor",
+      "gender": "male",
+      "age": "young",
+      "accent": "andalusian",
+      "description": "Warm, deep, and expressive Spanish male voice from Spain. Perfect for commercials, storytelling, audiobooks, cinematic narration, AI assistants, social media content, and emotional voiceovers. Clear pronunciation, natural delivery, and versatile performance.",
+      "preview_url": "https://api.us.elevenlabs.io/v1/voices/svj03RH3i7SeP6ikII3q/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJjZjFjZWQ2NWI5NGY0NTIwYThjMWYyYjI1YjEzYmEyZCIsImZpbGVuYW1lIjoiSFBjYnVMUHMyWTBvWno4c3BMYXAubXAzIiwidGltZXN0YW1wIjoxNzk2Mjc3NjAwMDAwMDAwfQ%3D%3D"
+    },
+    "alternativa": {
+      "voice_id": "LFPjn8ZBg3VjrjHxRH89",
+      "public_owner_id": "2e686f66095acdc7f716e3695214304b8bf2030a673865e8e60d9a0d0eadcfa9",
+      "name": "Ismael - Andalusian from Málaga",
+      "gender": "male",
+      "age": "young",
+      "accent": "andalusian",
+      "description": "An Andalusian from Málaga, around 20 years old.",
+      "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/f91e6247ea68430ba6d27cee693f88d3/voices/LFPjn8ZBg3VjrjHxRH89/9c3d38d2-31a5-4e45-8625-edc78e9d87b3.mp3"
+    }
+  },
+  "LUCÍA": {
+    "principal": {
+      "voice_id": "iMELG2LI8E5GYtkXgAtd",
+      "public_owner_id": "f9b65adacff89a5bc7f8c77c23c2abc4f675499cc436e6c3ad82e030a324e044",
+      "name": "Mara",
+      "gender": "female",
+      "age": "young",
+      "accent": "peninsular",
+      "description": "30+ female from Salamanca.",
+      "preview_url": "https://api.us.elevenlabs.io/v1/voices/iMELG2LI8E5GYtkXgAtd/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJiZDBhNTRmYjE3YjM0YzE3ODQwZjBjNzgxNmY5MzRkNSIsImZpbGVuYW1lIjoiYTk1NmYwYzItMGE1YS00NTU2LTgyYTgtNjI5ZjU4ZDQyOGIxLm1wMyIsInRpbWVzdGFtcCI6MTc5NjI3NzYwMDAwMDAwMH0%3D"
+    },
+    "alternativa": {
+      "voice_id": "gD1IexrzCvsXPHUuT0s3",
+      "public_owner_id": "e9a6840c69b79812b77ea81fa11d55aaf80dcf1938fa0137bf7f514f67f75c99",
+      "name": "Sara Martin  - Young and Reflective",
+      "gender": "female",
+      "age": "young",
+      "accent": "peninsular",
+      "description": "Young female Spanish-Castillian accent. Suitable for Dialogue and Characters.",
+      "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/user/8RYUsFHsalUXjwVG0LjhNwH1j022/voices/gD1IexrzCvsXPHUuT0s3/WY67NpfVmhHjAnNNZpY9.mp3"
+    }
+  },
+  "CARMEN": {
+    "principal": {
+      "voice_id": "d8aHlmmbQSAUuIGdJwl5",
+      "public_owner_id": "64cbc624eb5aab4e95a968e1f41d75402277cca6e549036ed17e56ea33bbbc9e",
+      "name": "Marisa - Bold and Polished",
+      "gender": "female",
+      "age": "middle_aged",
+      "accent": "peninsular",
+      "description": "A bold, polished middle-aged Castilian Spanish female voice with a rich, slightly raspy edge, ideal for adverts, product launches and campaigns.",
+      "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/1da06ea679a54975ad96a2221fe6530d/voices/d8aHlmmbQSAUuIGdJwl5/ae42128d-f097-47de-8df5-d1c71bdcc7a7.mp3"
+    },
+    "alternativa": {
+      "voice_id": "KJks7FFRbBYP1Sb4Ojf9",
+      "public_owner_id": "64cbc624eb5aab4e95a968e1f41d75402277cca6e549036ed17e56ea33bbbc9e",
+      "name": "Inmaculada - Composed and Warm",
+      "gender": "female",
+      "age": "middle_aged",
+      "accent": "peninsular",
+      "description": "A composed, warm middle-aged Castilian Spanish female voice with a slightly deep, raspy texture, made for lessons, documentaries and training.",
+      "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/1da06ea679a54975ad96a2221fe6530d/voices/KJks7FFRbBYP1Sb4Ojf9/24839499-ec09-42df-8654-67b2b3dc133e.mp3"
+    }
+  },
+  "REMEDIOS": {
+    "principal": {
+      "voice_id": "YDDaC9XKjODs7hY78qEW",
+      "public_owner_id": "b11ba57b5815bf861c2cb764605fd53a9544948008706505e87a2765ac4b5717",
+      "name": "MariCarmen - Hurried and Intimidating",
+      "gender": "female",
+      "age": "middle_aged",
+      "accent": "peninsular",
+      "description": "Mari Carmen is a Spanish Middle Aged woman who is always complaining and grumpy. Works well for characters.",
+      "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/09e71d7d3a9b4b12a719c34169fcf3f1/voices/YDDaC9XKjODs7hY78qEW/MZakyrm2iUPrbWNpJjfS.mp3"
+    },
+    "alternativa": {
+      "voice_id": "CAUZuxZlJAKTgeXNvW7T",
+      "public_owner_id": "64cbc624eb5aab4e95a968e1f41d75402277cca6e549036ed17e56ea33bbbc9e",
+      "name": "Engracia - Sassy and Theatrical",
+      "gender": "female",
+      "age": "middle_aged",
+      "accent": "peninsular",
+      "description": "A sassy, theatrical middle-aged Castilian Spanish female voice with bright, expressive colour, ideal for animated series, games and comic roles.",
+      "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/1da06ea679a54975ad96a2221fe6530d/voices/CAUZuxZlJAKTgeXNvW7T/c300d5f4-df39-45c1-bcb5-7e9895c705d2.mp3"
+    }
+  },
+  "ARRANZ": {
+    "principal": {
+      "voice_id": "dubKHhgsG7CuDP2q9AE9",
+      "public_owner_id": "64cbc624eb5aab4e95a968e1f41d75402277cca6e549036ed17e56ea33bbbc9e",
+      "name": "Montserrat - Poised and Precise",
+      "gender": "female",
+      "age": "middle_aged",
+      "accent": "peninsular",
+      "description": "A poised, precise middle-aged Castilian Spanish female voice with a calm, deep tone, ideal for e-learning, explainers and corporate training.",
+      "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/1da06ea679a54975ad96a2221fe6530d/voices/dubKHhgsG7CuDP2q9AE9/207ac7cc-7804-408d-ae90-fa7de05f2b15.mp3"
+    },
+    "alternativa": {
+      "voice_id": "KJks7FFRbBYP1Sb4Ojf9",
+      "public_owner_id": "64cbc624eb5aab4e95a968e1f41d75402277cca6e549036ed17e56ea33bbbc9e",
+      "name": "Inmaculada - Composed and Warm",
+      "gender": "female",
+      "age": "middle_aged",
+      "accent": "peninsular",
+      "description": "A composed, warm middle-aged Castilian Spanish female voice with a slightly deep, raspy texture, made for lessons, documentaries and training.",
+      "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/1da06ea679a54975ad96a2221fe6530d/voices/KJks7FFRbBYP1Sb4Ojf9/24839499-ec09-42df-8654-67b2b3dc133e.mp3"
+    }
+  },
+  "PILAR": {
+    "principal": {
+      "voice_id": "lK0ONLTrmcFYJ2Of0rej",
+      "public_owner_id": "64cbc624eb5aab4e95a968e1f41d75402277cca6e549036ed17e56ea33bbbc9e",
+      "name": "Candela - Cheeky and Sparkling",
+      "gender": "female",
+      "age": "young",
+      "accent": "peninsular",
+      "description": "A cheeky, sparkling young Castilian Spanish female voice with a teasing, playful bounce, great for animated characters and video games.",
+      "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/1da06ea679a54975ad96a2221fe6530d/voices/lK0ONLTrmcFYJ2Of0rej/5c297799-dd6d-4d66-aa97-d2e98e2b3e6f.mp3"
+    },
+    "alternativa": {
+      "voice_id": "3xo8vOwxfBdazUIbWODB",
+      "public_owner_id": "6b21665335de2d233887af08c052e208965ebf2072ef33ddb6984a187f3afdc4",
+      "name": "Esther - Spain",
+      "gender": "female",
+      "age": "young",
+      "accent": "peninsular",
+      "description": "Fun, warm, enthusiastic, loving, and laid-back.",
+      "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/5010708e02a54b12a0a0996e08386027/voices/3xo8vOwxfBdazUIbWODB/82a7afd1-6e91-49f5-8767-155dc6dbc8f4.mp3"
+    }
+  },
+  "MARTA IBARRA": {
+    "principal": {
+      "voice_id": "SAwynovENwS1fUxnL75T",
+      "public_owner_id": "a00c32b7b08bc0594491dd6d4447a51811c636af5fc140c2b20174dffdd179b0",
+      "name": "Elena - Professional & Clear",
+      "gender": "female",
+      "age": "middle_aged",
+      "accent": "peninsular",
+      "description": "A clear, direct voice in Peninsular Spanish, ideal for presentations, social media, and professional audio content.",
+      "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/254dfa89181c41da9d73594188adc6f3/voices/SAwynovENwS1fUxnL75T/fba7f7ea-81be-440e-813b-ba8bd3be03e5.mp3"
+    },
+    "alternativa": {
+      "voice_id": "ERYLdjEaddaiN9sDjaMX",
+      "public_owner_id": "23087a42dd75289939cb09cc60646bd1a9652b70e0065f2fa4c97e75675b09e5",
+      "name": "Gabriela Sainz - Bright and Professional",
+      "gender": "female",
+      "age": "middle_aged",
+      "accent": "peninsular",
+      "description": "Middle-aged female voice, optimal for conversations.",
+      "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/dd3e2f14699d40cf888a8f5be82bfb60/voices/ERYLdjEaddaiN9sDjaMX/VJMv9U59EZtOqIFovh2j.mp3"
+    }
+  },
+  "TOÑO": {
+    "principal": {
+      "voice_id": "J5hu7rFtEb1rgdJDH30E",
+      "public_owner_id": "2abcd89f03850a11d155e888c1f9dd6aae8d94dcf53609c61a7f641001ad5fdc",
+      "name": "JR- Calm & friendly",
+      "gender": "male",
+      "age": "young",
+      "accent": "peninsular",
+      "description": "A 21-year-old with a calm and composed voice.",
+      "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/d335dcef101142c5bb46f7995514ceda/voices/J5hu7rFtEb1rgdJDH30E/f5694c72-277b-4e17-9cf1-9cb1063d1012.mp3"
+    },
+    "alternativa": {
+      "voice_id": "6X3rSPfxjGvtcD9GxQcW",
+      "public_owner_id": "e99b02348f5de9f938557bc3d933295a978298bcb9cde95af0c7102560ece287",
+      "name": "Pablo - Friendly & Explanatory",
+      "gender": "male",
+      "age": "young",
+      "accent": "peninsular",
+      "description": "A friendly, approachable, and explanatory voice of a 24-year-old man.",
+      "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/e3348114e612416ba16ef8d064afd4fa/voices/6X3rSPfxjGvtcD9GxQcW/ccb7d0d9-bdc2-438d-b820-cd3375c679aa.mp3"
+    }
+  },
+  "BENÍTEZ": {
+    "principal": {
+      "voice_id": "syjZiIvIUSwKREBfMpKZ",
+      "public_owner_id": "72662d6c46d3bdad3f0f08a7e851c4869873a26d5d852113ef46f5c6674ac6b5",
+      "name": "Jacobo Montoro - Full and Gentle",
+      "gender": "male",
+      "age": "middle_aged",
+      "accent": "andalusian",
+      "description": "Warm middle-aged male voice with an accent from southern Spain. Perfect for narrative with a local spin.",
+      "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/user/8zinozDcfuPKRKRZ5ZEcv7QKZba2/voices/syjZiIvIUSwKREBfMpKZ/8H6NwsopJC9yfjfZwrQa.mp3"
+    },
+    "alternativa": {
+      "voice_id": "4FMxnogu8ehUVsRIxx9H",
+      "public_owner_id": "b7f22ea09673b7485921e31a8e5ace98d980cf3962b5d46b8eb3c214499f7c22",
+      "name": "Carlos - Warm, Deep and Smooth",
+      "gender": "male",
+      "age": "middle_aged",
+      "accent": "andalusian",
+      "description": "A very warm and deep Spanish voice. Perfect for podcasts, radio and other entertainment!",
+      "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/user/s3eisoqJPRQCHAUFpAeMozzui9U2/voices/4FMxnogu8ehUVsRIxx9H/tKcVyxBabFFTs4Dcxgt9.mp3"
+    }
+  },
+  "PADRE JULIÁN": {
+    "principal": {
+      "voice_id": "BsKnJiNFINLoFHTDzR0f",
+      "public_owner_id": "9b2f5e7a9b80b55d603297619ca4ac83c4e6b52b4b50b9911287f6cd29eca66a",
+      "name": "Alejandro - Old, Deep & Wise Storyteller",
+      "gender": "male",
+      "age": "old",
+      "accent": "peninsular",
+      "description": "Authentic elderly male voice from Spain: a man in his 80s speaking native Castilian (Peninsular) Spanish. Deep, grave and warm, with the natural texture and calm authority that only real age brings. Trustworthy and close, like a grandfather telling you a story. Ideal for documentaries, history and culture channels, audiobooks, storytelling, TV and radio commercials, brand campaigns, testimonials, e-learning, podcasts and conversational content. Credible, emotional and serene.",
+      "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/7cd563d539794bbc9a8e3e70028e8ef3/voices/BsKnJiNFINLoFHTDzR0f/Shfn2G7sAuBC7emwsQ6J.mp3"
+    },
+    "alternativa": {
+      "voice_id": "GojDwihhnL1f7RrBuXsJ",
+      "public_owner_id": "0accd5cfaaabc376ff2d1b8b731e572ff3e79be12691759ade3348ae0ffb7e9c",
+      "name": "Luis - Polished, Mature and Credible",
+      "gender": "male",
+      "age": "old",
+      "accent": "peninsular",
+      "description": "Warm, semi-deep voice with authenticity and depth. At 62, I deliver credibility and humanity, with the versatility to sound friendly and engaging or strong and commanding. A unique voice that brings stories to life and connects emotionally with the audience.",
+      "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/8f832f68794e4e7cb6cdb17339b25e9c/voices/GojDwihhnL1f7RrBuXsJ/4QJcYrdP20KGernlza4s.mp3"
+    }
+  },
+  "LERMA": {
+    "principal": {
+      "voice_id": "orF2qy9215xjwqqxqsWW",
+      "public_owner_id": "3fa50c02b2a258918cc661fdf2c741830fcffdbef10297caedb757166d9fff5c",
+      "name": "Rafael - Expressive and Theatrical",
+      "gender": "male",
+      "age": "old",
+      "accent": "peninsular",
+      "description": "Spanish Mature Storytelling, Expressive and Colourful voice, a bit raspy, ideal for inspiring epic tales and legends.",
+      "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/70aeebf22b3d4b519e6b9d205612971d/voices/orF2qy9215xjwqqxqsWW/Ebnx2lg8i00UFK1bDKXe.mp3"
+    },
+    "alternativa": {
+      "voice_id": "RnKqZYEeVQciORlpiCz0",
+      "public_owner_id": "7002773bd1c07cf8361315f412cee881a7a87dc7b5323a8af5723b58be406be7",
+      "name": "Baldo - Husky, Mature and Alluring",
+      "gender": "male",
+      "age": "middle_aged",
+      "accent": "peninsular",
+      "description": "Mature and serious male voice. Ideal for storytelling and advertising.",
+      "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/6ccb007e56ba4b22968ac0681f6569b2/voices/RnKqZYEeVQciORlpiCz0/16c7865f-e585-45e6-87ae-d39460f5bef7.mp3"
+    }
+  },
+  "EL RUBIO": {
+    "principal": {
+      "voice_id": "RnKqZYEeVQciORlpiCz0",
+      "public_owner_id": "7002773bd1c07cf8361315f412cee881a7a87dc7b5323a8af5723b58be406be7",
+      "name": "Baldo - Husky, Mature and Alluring",
+      "gender": "male",
+      "age": "middle_aged",
+      "accent": "peninsular",
+      "description": "Mature and serious male voice. Ideal for storytelling and advertising.",
+      "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/6ccb007e56ba4b22968ac0681f6569b2/voices/RnKqZYEeVQciORlpiCz0/16c7865f-e585-45e6-87ae-d39460f5bef7.mp3"
+    },
+    "alternativa": {
+      "voice_id": "HMCmDsbKeaSZp5LMOYKR",
+      "public_owner_id": "f0e1fd536a9dca30b2f54eb12423d3f545648a33acff0582990f2bbac8678833",
+      "name": "Johnny - Mocking, Sarcastic and Rich",
+      "gender": "male",
+      "age": "middle_aged",
+      "accent": "peninsular",
+      "description": "A mischievous, mocking, cartoonish voice... perfect for characters in movies, stories, dubbing, audiobooks, and any video that needs a sardonic character with a lot of personality.",
+      "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/user/h4CX467MXybQ9DxwzRsNHLdqxBC2/voices/HMCmDsbKeaSZp5LMOYKR/EMHGGgtM4w6UdiYt06Y8.mp3"
+    }
+  },
+  "ORTEGA": {
+    "principal": {
+      "voice_id": "7ilYbYb99yBZGMUUKSaf",
+      "public_owner_id": "5b3af3023a6a0a8038468421b94bd2e186c5aca7d7489e343c3acece8f269541",
+      "name": "Alex - Smooth, Professional and Pleasant",
+      "gender": "male",
+      "age": "middle_aged",
+      "accent": "peninsular",
+      "description": "40 years old Spanish male, with neutral, clear and calm voice.",
+      "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/user/Qb19OyvHcRUcbBQGoxYEhoYKFmg1/voices/7ilYbYb99yBZGMUUKSaf/Kw9ZUUyoze8OyV2kmCPw.mp3"
+    },
+    "alternativa": {
+      "voice_id": "6VhI0BBMzbLqzPaeqUCz",
+      "public_owner_id": "1acd69d5fd37b36d7028f227a63d9975c2f116f1d54ca3da53725e54b52d4d35",
+      "name": "Victor - Approachable and Instructive",
+      "gender": "male",
+      "age": "middle_aged",
+      "accent": "peninsular",
+      "description": "Spanish 40 years old male voice with a bit of Galician accent. Works well for Informative videos.",
+      "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/user/5ZYfqUKaxNSA9elGT1r7akdx69d2/voices/6VhI0BBMzbLqzPaeqUCz/HeqclfQuDDruKYAFk79m.mp3"
+    }
+  },
+  "DANI": {
+    "principal": {
+      "voice_id": "7QQzpAyzlKTVrRzQJmTE",
+      "public_owner_id": "64c143fb8d68009049a99daa97750c18f37834c214041b2bf49dc343668cc14f",
+      "name": "Dani - Hurried, Dynamic and Engaging",
+      "gender": "male",
+      "age": "young",
+      "accent": "peninsular",
+      "description": "Young Spanish male voice. Great for Conversation.",
+      "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/519a25545582420c91a38d970b9e73d6/voices/7QQzpAyzlKTVrRzQJmTE/FXHYsdSLVYvp0GHMgTjR.mp3"
+    },
+    "alternativa": {
+      "voice_id": "RwzBDEn5f6FIgpAjH9YN",
+      "public_owner_id": "a61b869123cc88e6c504b9e66c9861517099c4c9838c2506825636ed6bbe8782",
+      "name": "Gabriel Blanco - Energetic and Engaging",
+      "gender": "male",
+      "age": "young",
+      "accent": "peninsular",
+      "description": "If your script is boring, at least make it sound good.\nHi, my name is Gabriel Blanco, and I can make the microwave manual interesting.\nA natural voice, perfect for narrations, tutorials, or social media videos. With a friendly and engaging tone so your audience doesn't fall asleep like they're watching 2001: A Space Odyssey, and so even your brother-in-law can understand string theory.",
+      "preview_url": "https://api.us.elevenlabs.io/v1/voices/RwzBDEn5f6FIgpAjH9YN/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ1c2VyX2lkIjoiNFVyeTlCUjZDSFFhdFlDNllQbGVlVzVTRFNtMiIsImZpbGVuYW1lIjoiUmdBVzlqcG9iOEppZ3QzbE82REsubXAzIiwidGltZXN0YW1wIjoxNzk2Mjc3NjAwMDAwMDAwfQ%3D%3D"
+    }
+  },
+  "ALCALDE GASPAR": {
+    "principal": {
+      "voice_id": "GojDwihhnL1f7RrBuXsJ",
+      "public_owner_id": "0accd5cfaaabc376ff2d1b8b731e572ff3e79be12691759ade3348ae0ffb7e9c",
+      "name": "Luis - Polished, Mature and Credible",
+      "gender": "male",
+      "age": "old",
+      "accent": "peninsular",
+      "description": "Warm, semi-deep voice with authenticity and depth. At 62, I deliver credibility and humanity, with the versatility to sound friendly and engaging or strong and commanding. A unique voice that brings stories to life and connects emotionally with the audience.",
+      "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/8f832f68794e4e7cb6cdb17339b25e9c/voices/GojDwihhnL1f7RrBuXsJ/4QJcYrdP20KGernlza4s.mp3"
+    },
+    "alternativa": {
+      "voice_id": "851ejYcv2BoNPjrkw93G",
+      "public_owner_id": "f0e1fd536a9dca30b2f54eb12423d3f545648a33acff0582990f2bbac8678833",
+      "name": "Tony - Expressive, Fast and Spontaneous",
+      "gender": "male",
+      "age": "middle_aged",
+      "accent": "peninsular",
+      "description": "Perfect voice for conversations, Dubbing, natural and casual readings. Ideal for dubbing social media videos or movies. Warm, conversational voice.",
+      "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/b5c4f969e1da4fb486d397da3b739fe4/voices/851ejYcv2BoNPjrkw93G/vrPkU7jIK692UjHarykV.mp3"
+    }
+  },
+  "NOTARIO BENAVIDES": {
+    "principal": {
+      "voice_id": "sDuUJMeNJR828mXTRrDh",
+      "public_owner_id": "f9a6afaf35adb5210de52be24c76e56f11554978474a2ef938437ac51ecae891",
+      "name": "Hernán Cortés - Deep, Velvety and Round",
+      "gender": "male",
+      "age": "middle_aged",
+      "accent": "peninsular",
+      "description": "Middle-aged male, Deep, soft voice with a slow pace. Great for Narrations & Storytelling.",
+      "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/c095df3340164d1ab8ef02001e0ed991/voices/sDuUJMeNJR828mXTRrDh/CGXjD6HLyrqO94ABn7LW.mp3"
+    },
+    "alternativa": {
+      "voice_id": "0vrPGvXHhDD3rbGURCk8",
+      "public_owner_id": "f06cefa75c98ddd4915d8739674374965ac9ae24136c861237843829f870cd51",
+      "name": "Bosco - Deep, Engaging and Nuanced",
+      "gender": "male",
+      "age": "middle_aged",
+      "accent": "peninsular",
+      "description": "Professional voice actor. A deep, slow voice with deliberate pauses. Each word lands gently, creating calm and mystery through thoughtful silence. Perfect for guided meditations, relaxing storytelling, hypnosis or moments of quiet reflection.",
+      "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/f154d13c830e4a7e8b5028375f995452/voices/0vrPGvXHhDD3rbGURCk8/smFnqkCWWFajgj0M3wAT.mp3"
+    }
+  },
+  "SALAZAR": {
+    "principal": {
+      "voice_id": "y6WtESLj18d0diFRruBs",
+      "public_owner_id": "e9a6840c69b79812b77ea81fa11d55aaf80dcf1938fa0137bf7f514f67f75c99",
+      "name": "David Martin - Clear, Calm and Elegant",
+      "gender": "male",
+      "age": "young",
+      "accent": "peninsular",
+      "description": "Young Spanish-Castillian Male voice. Great for Informative content.",
+      "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/user/8RYUsFHsalUXjwVG0LjhNwH1j022/voices/y6WtESLj18d0diFRruBs/kbnBDZknYZrJFS9NaH63.mp3"
+    },
+    "alternativa": {
+      "voice_id": "1L0ubPimgT4w6tFx3EmH",
+      "public_owner_id": "7127325de7c126ec8432af88ad90ac469e17cbadb890ca54b1ba95d9ca08bfd2",
+      "name": "Roger - Calm, Clear and Neutral",
+      "gender": "male",
+      "age": "middle_aged",
+      "accent": "peninsular",
+      "description": "Adult male voice with a neutral Spanish accent. Versatile, clear, natural, and professional.\nPerfect for a wide range of uses: narration for audiobooks and documentaries, voiceover for podcasts, YouTube videos, advertising, and online courses (e-learning). A reliable and mature tone for any project.",
+      "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/43668f66b6e2456892de388a118507e5/voices/1L0ubPimgT4w6tFx3EmH/LbJAfIBPBpKQodfM5OSp.mp3"
+    }
+  }
+}

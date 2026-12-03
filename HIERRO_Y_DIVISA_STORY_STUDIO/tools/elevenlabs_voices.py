@@ -4,7 +4,9 @@ HIERRO Y DIVISA · síntesis de voz con ElevenLabs.
 
 Subcomandos:
   check                 cuota de la cuenta frente a los caracteres necesarios
-  design [NOMBRE...]    crea las voces con Voice Design a partir de VOICE_BIBLE.md
+  cast [--alt]          añade a la cuenta las voces de la biblioteca elegidas en 05_AUDIO/voice_casting.json
+                        (castellano peninsular / andaluz; requiere plan de pago y unas 21 plazas de voz: plan Creator)
+  design [NOMBRE...]    alternativa: crea las voces con Voice Design a partir de VOICE_BIBLE.md
                         (guarda una muestra en 05_AUDIO/VOICE_PREVIEWS/ y el Voice ID en 05_AUDIO/voice_ids.json)
   synth [--chapter 01] [--limit N] [--only C01_E001_L001,...]
                         sintetiza las tomas pendientes de VOICE_RECORDING_TRACKER.csv
@@ -179,6 +181,26 @@ def cmd_design(names):
     return 0
 
 
+def cmd_cast(args):
+    """Añade a la cuenta las voces de la biblioteca elegidas en el casting."""
+    role = "alternativa" if "--alt" in args else "principal"
+    casting = json.loads((AUDIO / "voice_casting.json").read_text(encoding="utf-8"))
+    specs, ids = voice_specs(), load_ids()
+    for char, opts in casting.items():
+        key = spec_for(char, specs)
+        if key in ids:
+            continue
+        v = opts[role]
+        r = api("POST", f"/v1/voices/add/{v['public_owner_id']}/{v['voice_id']}", json={"new_name": f"HyD · {char.title()}"})
+        if r.status_code != 200:
+            print(f"{char}: ERROR {r.status_code} {r.text[:200]}")
+            return 1
+        ids[key] = {"voice_id": r.json()["voice_id"], "name": char, "library_voice": v["name"], "role": role}
+        IDS.write_text(json.dumps(ids, indent=2, ensure_ascii=False))
+        print(f"{char} → {v['name']}")
+    return 0
+
+
 def v3_stability(x: float) -> float:
     return min((0.0, 0.5, 1.0), key=lambda v: abs(v - x))
 
@@ -284,11 +306,11 @@ def cmd_wav():
 
 
 def main():
-    if len(sys.argv) < 2 or sys.argv[1] not in ("check", "design", "synth", "fx", "wav"):
+    if len(sys.argv) < 2 or sys.argv[1] not in ("check", "cast", "design", "synth", "fx", "wav"):
         print(__doc__)
         return 1
     c, a = sys.argv[1], sys.argv[2:]
-    cmds = {"check": cmd_check, "design": lambda: cmd_design(a), "synth": lambda: cmd_synth(a), "fx": cmd_fx, "wav": cmd_wav}
+    cmds = {"check": cmd_check, "cast": lambda: cmd_cast(a), "design": lambda: cmd_design(a), "synth": lambda: cmd_synth(a), "fx": cmd_fx, "wav": cmd_wav}
     return cmds[c]()
 
 
