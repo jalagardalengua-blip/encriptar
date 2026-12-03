@@ -123,8 +123,8 @@ def cmd_check():
 def sample_text(speaker: str) -> str:
     lines = [TAG_RE.sub("", x["texto"]).strip() for x in rows() if x["personaje"] == speaker]
     txt = ""
-    for l in sorted(lines, key=len, reverse=True):
-        if len(txt) + len(l) > 600:
+    for l in sorted(lines, key=lambda x: abs(len(x) - 110)):
+        if len(txt) + len(l) > 160:
             break
         txt = (txt + " " + l).strip()
     while len(txt) < 120:
